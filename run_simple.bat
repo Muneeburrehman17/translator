@@ -1,0 +1,3 @@
+@echo off
+echo Starting Simple Language Translator...
+streamlit run simple_translator.py --server.port 8502
